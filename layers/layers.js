@@ -15,7 +15,7 @@ var lyr__0 = new ol.layer.Vector({
                 style: style__0,
                 popuplayertitle: 'Αληθινή Ακτογραμμή',
                 interactive: false,
-                title: '<img src="styles/legend/_0.png" /> Αληθινή Ακτογραμμή'
+                title: '<img src="styles/legend/layer_0.png" /> Αληθινή Ακτογραμμή'
             });
 var format__1 = new ol.format.GeoJSON();
 var features__1 = format__1.readFeatures(json__1, 
@@ -34,7 +34,7 @@ var lyr__1 = new ol.layer.Vector({
                 style: style__1,
                 popuplayertitle: 'Μνημεία',
                 interactive: true,
-                title: '<img src="styles/legend/_1.png" /> Μνημεία'
+                title: '<img src="styles/legend/layer_1.png" /> Μνημεία'
             });
 var format__2 = new ol.format.GeoJSON();
 var features__2 = format__2.readFeatures(json__2, 
@@ -53,7 +53,7 @@ var lyr__2 = new ol.layer.Vector({
                 style: style__2,
                 popuplayertitle: 'Αρχαιολογικοί Τόποι',
                 interactive: true,
-                title: '<img src="styles/legend/_2.png" /> Αρχαιολογικοί Τόποι'
+                title: '<img src="styles/legend/layer_2.png" /> Αρχαιολογικοί Τόποι'
             });
 var format__3 = new ol.format.GeoJSON();
 var features__3 = format__3.readFeatures(json__3, 
@@ -72,7 +72,7 @@ var lyr__3 = new ol.layer.Vector({
                 style: style__3,
                 popuplayertitle: 'Ιστορικοί Τόποι',
                 interactive: true,
-                title: '<img src="styles/legend/_3.png" /> Ιστορικοί Τόποι'
+                title: '<img src="styles/legend/layer_3.png" /> Ιστορικοί Τόποι'
             });
 
 // Georeferenced archaeological-area raster (same USER:100000 map coordinates)
