@@ -3,6 +3,7 @@
 ## **Description**
 Using data from the Archaeological Cadastre of Greece and web map of the EarthMC minecraft server, it was possible
 to create a web map with the data of the cadastre on EarthMC (Minecraft) coordinates corresponding to the actual locations.
+You can view the web map itself at: https://blolgr.github.io/Greek-Archaeological-Cadastre-on-EarthMC-Terra-Nostra/
 
 ## **How was it made?**
 It was created using data from *https://earthmc.net/map* and *https://sdigmap.tee.gov.gr/sdmquery/public* inside QGIS 3.40.9
