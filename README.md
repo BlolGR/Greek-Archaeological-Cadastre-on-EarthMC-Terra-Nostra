@@ -22,7 +22,7 @@ version may or may not be created in the future.
 
 ## **Features**
 The web map features a raster layer of the territory corresponding to Greece inside the server. Due to qgis2web having a
-problem included raster layers, only one was included. It also features the actual Greek coastline and borders projected
+problem when including raster layers, only one was included. It also features the actual Greek coastline and borders projected
 into Minecraft coordinates for reference. Then of course it consists of points with Historical Sites (Ιστορικοί Τόποι),
 Archaeological Sites (Αρχαιολογικοί Χώροι) and Monuments (Μνημεία). Clicking on a point will show the information about it
 (name, borough, institution, type) and of course the X and Z Minecraft coordinates corresponding the actual location.
